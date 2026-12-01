@@ -1,4 +1,4 @@
-# 脚本体检器（script-check）
+# 脚本体检器（userscript-check）
 
 把一段 JS / userscript 粘进来，**不执行它**，只看文本特征，告诉你它有没有可疑行为。
 
